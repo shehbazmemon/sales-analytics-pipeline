@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Generated datasets
+data/cleaned/*.csv
+
+# Raw dataset (until redistribution permission is verified)
+data/raw/*.csv
+
+# Local configuration
+.env
+.env.*
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
