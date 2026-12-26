@@ -1,5 +1,14 @@
 # Sales Analytics ETL Pipeline
 
+## Project Highlights
+
+- Processed and validated 9,994 retail sales records.
+- Developed Python/Pandas ETL transformations and data quality checks.
+- Implemented MySQL staging and final tables.
+- Resolved CSV import failures involving embedded quotation marks.
+- Reconciled sales, profit, quantity, and record counts.
+- Developed six analytical SQL queries using CTEs and window functions.
+
 ## 1. Project Overview
 
 This project demonstrates the development of a batch Extract, Transform, and Load (ETL) pipeline using Python, Pandas, and MySQL.
