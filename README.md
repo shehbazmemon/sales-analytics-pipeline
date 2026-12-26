@@ -54,6 +54,37 @@ The resulting cleaned dataset contains 9,994 records and 22 columns.
 
 The original source file is preserved without modification.
 
+### Dataset Source
+
+The dataset was downloaded from Kaggle:
+
+**Dataset:** Superstore Dataset - Final
+
+**Source:** https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+
+**Dataset contributor:** vivek468
+
+The original dataset is not included in this repository.
+
+To reproduce the project:
+
+1. Visit the Kaggle dataset page.
+2. Download the dataset.
+3. Extract the downloaded archive if necessary.
+4. Locate the Superstore CSV file.
+5. Rename the file to `Superstore.csv` if necessary.
+6. Place it inside `data/raw/`.
+
+The Python ETL script expects the file at:
+
+`data/raw/Superstore.csv`
+
+The source file should contain 9,994 records and 21 columns.
+
+The ETL script reads the CSV using `cp1252` encoding.
+
+Generated cleaned datasets are excluded from version control because they can be recreated by running the Python ETL script.
+
 ## 4. ETL Pipeline Architecture
 
 The project implements a batch ETL pipeline that extracts raw sales data, validates and transforms records, and loads them into MySQL for analytical reporting.
